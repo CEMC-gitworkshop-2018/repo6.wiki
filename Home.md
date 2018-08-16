@@ -1,5 +1,5 @@
 * [Course Addenda](Course-Addenda)
-* [Course Notes](https://example.com)
+* **[Course Notes](https://example.com)**
 
 
 ## Labs
